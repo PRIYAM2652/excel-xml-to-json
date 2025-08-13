@@ -1,0 +1,22 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #f0f4f7, #dce9f1);
+}
+
+.card {
+  border-radius: 15px;
+  background-color: white;
+}
+
+.table thead th {
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.table tbody td {
+  font-size: 0.95rem;
+}
+
+a.btn {
+  font-weight: 500;
+}
